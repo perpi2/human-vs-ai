@@ -78,5 +78,7 @@ pip install -r requirements.txt
    python app.py
    ```
 
-## Author
-**Per Pettersson Ihse** – M.Sc. Student in Industrial Engineering and Management (Applied Mathematics), KTH Royal Institute of Technology.
+## Authors
+**Per Pettersson Ihse** 
+**Carl Björkvall** 
+
