@@ -79,6 +79,6 @@ pip install -r requirements.txt
    ```
 
 ## Authors
-*Per Pettersson Ihse
-*Carl Björkvall
+**Per Pettersson Ihse**
+**Carl Björkvall**
 
